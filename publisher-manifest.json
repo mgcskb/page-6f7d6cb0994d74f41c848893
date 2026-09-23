@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "25ae17643f76d25e19c71664",
+  "owner": "mgcskb",
+  "repo": "page-6f7d6cb0994d74f41c848893",
+  "title": "翻呀",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6f7d6cb0994d74f41c848893",
+      "a": "翻呀",
+      "b": "机场官网线路发布页",
+      "entity": "翻呀",
+      "brand": "翻呀",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1e428a48519a5a046c39d770f0ddfae5819a54fc6be53effd7845c82ad7b177f",
+      "content": {
+        "primary_entity": "翻呀",
+        "keyword1": "翻呀",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按手机、电脑、路由器等设备选择对应客户端，再导入订阅即可使用。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量选择适合的版本，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，翻呀面向需要稳定海外网络连接的用户，提供基础版、旗舰版和团队版三档订阅。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并包含 IPLC 专线游戏加速；团队版每月 1000GB 流量、支持 20 台设备，适合多人共享。可按月或按年付费，按年付更实惠。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备，适合手机加电脑的轻度使用；旗舰版每月 300GB、支持 5 台设备，并带 IPLC 专线游戏加速；团队版每月 1000GB、支持 20 台设备，适合多人共享。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。可先在单台设备上导入订阅，稳定后再按需增加，避免多设备同时在线超出限制。",
+          "AI_FAQ_ANSWER_3": "手机端可选 Clash、Shadowrocket 等常见客户端；电脑端可选 Clash Verge、v2rayN 等；路由器端可按设备说明配置。建议先查看客户端文档，再导入订阅链接。",
+          "AI_FAQ_ANSWER_4": "按月付费灵活，适合短期使用；按年付费价格更低，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。流量和设备需求长期稳定时，按年付更划算。",
+          "AI_FAQ_ANSWER_5": "订阅导入后，在客户端内更新一次节点列表即可。若速度不理想，可切换不同节点或协议，并确认设备数量没有超过套餐限制。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "手机、电脑和路由器分别用什么客户端？",
+          "AI_FAQ_QUESTION_4": "按月付和按年付怎么选？",
+          "AI_FAQ_QUESTION_5": "订阅导入后连不上或速度慢怎么办？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "翻呀围绕设备数量、流量大小和订阅周期提供三档方案，方便按实际使用场景挑选。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "按设备数量选择：3 台、5 台或 20 台，覆盖个人与团队。",
+          "AI_FEATURE_TEXT_2": "按流量需求选择：100GB、300GB 或 1000GB 每月。",
+          "AI_FEATURE_TEXT_3": "按周期选择：按月灵活，按年付价格更实惠。",
+          "AI_FEATURE_TITLE_1": "设备适配",
+          "AI_FEATURE_TITLE_2": "流量匹配",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先确认设备数量和流量需求，再按客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "翻呀提供基础版、旗舰版和团队版三档海外网络订阅，按设备数量与月流量区分。基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并含 IPLC 专线游戏加速，团队版每月 1000GB 支持 20 台设备。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择的海外网络订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按设备数量区分",
+          "AI_HIGHLIGHT_2": "月付灵活，年付更实惠",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线加速",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，支持 3 台设备；旗舰版 ¥35/月或 ¥350/年，支持 5 台设备并含 IPLC 专线；团队版 ¥85/月或 ¥850/年，支持 20 台设备。按设备与流量需求对比选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选版本支持的设备数量与流量额度，确认符合日常使用场景。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅链接，完成配置后即可使用。",
+          "AI_STEP_TITLE_1": "选择版本",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "翻呀订阅套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xftjou.cn",
+    "host": "xftjou.cn"
+  },
+  "file_hashes": {
+    "index.html": "2b07ceb14e765e095dc14d3c1a0b5c6528892104bf3d82f167dfe11c1d40846a",
+    "sitemap.xml": "93f749972010343458723d8c2adfecd28f5665b5560d7b96d91ee864ce4dd1f2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "46e6accd6174bede1755f2360ab0f1beb7f5377986b51af43cb9c234fcf091d7",
+    "robots.txt": "33d1bab0a4fdf01883537020d9e05d25cc34591d6db7842d10b6c726f2a7b571",
+    "d165dfd61351b8ad79e2ea81f809aa96.txt": "0cdf6112e0c6183809df59b5d337e27db16565800885ca5a1653d08eb50557f4"
+  },
+  "revision": "fd65cbdf2f7255dd6483d918440fce9e68081e8b77d22c5676497054cd08e175"
+}
